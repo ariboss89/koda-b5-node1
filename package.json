@@ -1,0 +1,29 @@
+{
+  "name": "koda-b5-node-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dateConversion.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "lint": "npx eslint .",
+    "fix": "npx eslint --fix ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ariboss89/koda-b5-node1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ariboss89/koda-b5-node1/issues"
+  },
+  "homepage": "https://github.com/ariboss89/koda-b5-node1#readme",
+  "devDependencies": {
+    "@stylistic/eslint-plugin": "^5.5.0",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0"
+  }
+}
