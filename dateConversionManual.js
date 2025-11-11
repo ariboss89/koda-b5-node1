@@ -7,13 +7,13 @@ const rl = createInterface({
 
 async function dateCheck() {
   try{
-    let dateInput = "aa-aa-aaaa";
-    //const dateInput = await rl.question('Input current date (ex: 11-11-2025) : ');
+    //let dateInput = "aa-aa-aaaa";
+    const dateInput = await rl.question("Input current date (ex: 11-11-2025) : ");
     if(dateInput.length > 10){
-      console.log("Format tanggal salah !!")
+      console.log("Format tanggal salah !!");
     }
-    else if(dateInput[2]!= '-' && dateInput[5] != '-'){
-      console.log("Format tanggal salah !!")
+    else if(dateInput[2]!= "-" && dateInput[5] != "-"){
+      console.log("Format tanggal salah !!");
     }
     else{
         let dateArray = dateInput.split("-");
